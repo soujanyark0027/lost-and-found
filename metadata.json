@@ -1,0 +1,6 @@
+{
+  "name": "FINDIT — Campus Lost & Found",
+  "description": "Privacy-preserving AI-powered lost and found matching and verification system for college campuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
