@@ -5,7 +5,7 @@ import multer from 'multer';
 import sharp from 'sharp';
 import { HttpError } from '../middleware/errorHandler.ts';
 
-const PRIVATE_UPLOAD_DIR = path.resolve(process.cwd(), 'storage', 'private-uploads');
+const PRIVATE_UPLOAD_DIR = process.env.VERCEL ? '/tmp/findit-private-uploads' : path.resolve(process.cwd(), 'storage', 'private-uploads');
 const MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024; // 5 MB
 
 const ALLOWED_MIME_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);

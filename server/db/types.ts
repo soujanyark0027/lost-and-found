@@ -301,6 +301,14 @@ export interface DataStore {
   }>;
   countClaims(filter?: { claimStatus?: ItemStatus }): Promise<number>;
 
+  // Chat
+  createChatMessage(input: {
+    matchId: string;
+    senderUserId: string;
+    body: string;
+  }): Promise<ChatMessageRecord>;
+  listChatMessages(matchId: string, limit: number): Promise<ChatMessageRecord[]>;
+
   // Notifications
   upsertNotificationUnique(input: {
     recipientUserId: string;
